@@ -1,0 +1,4 @@
+echo .vs/ > .gitignore
+echo *.user >> .gitignore
+echo *.suo >> .gitignore
+echo *.vcxproj.user >> .gitignore
